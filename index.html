@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Events &amp; Validation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="form-card" aria-labelledby="page-title">
+      <p class="eyebrow">JavaScript DOM Assignment #6</p>
+      <h1 id="page-title">Form Events &amp; Validation</h1>
+      <p class="intro">Complete each field to submit the form.</p>
+
+      <form id="registration-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required>
+        <p class="hint">Use at least 6 characters.</p>
+
+        <p id="form-message" class="message" aria-live="polite" role="status"></p>
+
+        <div class="actions">
+          <button class="submit-button" type="submit">Submit</button>
+          <button class="reset-button" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
